@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "ActivateSurvey": {
+      "commandName": "Project",
+      "commandLineArgs": "a"
+    },
+    "DeactivateSurvey": {
+      "commandName": "Project",
+      "commandLineArgs": "d"
+    }
+  }
+}
